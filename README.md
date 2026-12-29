@@ -41,13 +41,15 @@ pip install selenium webdriver-manager
 3. **Run Script #1 (BeautifulSoup)**:
 
 ```bash
-python scrape_bs4.py
-If blocked, the script will likely fail to retrieve full data.
+python cve-to-json-bs4.py
 ```
+
+If blocked, the script will likely fail to retrieve full data.
+
 4. **Run Script #2 (Selenium)**:
 
 ```bash
-python scrape_selenium.py
+python cve-to-json-selenium.py
 ```
 
 * A browser window will open.
